@@ -1,0 +1,19 @@
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Local development files
+*.log
+.DS_Store
+Thumbs.db
+
+# Backup files
+*.sql
+*.dump
+*.backup
+
+# Temporary files
+tmp/
+temp/
